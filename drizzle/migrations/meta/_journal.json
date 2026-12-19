@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797677252792,
+      "tag": "0000_nexus_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797677623506,
+      "tag": "0001_nexus_trigger_hardening",
+      "breakpoints": true
+    }
+  ]
+}

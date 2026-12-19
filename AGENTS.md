@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## NEXUS architecture
+- Use TanStack Start with modular React views and the generated Cloud client; authorization is enforced by PostgreSQL RLS and narrowly scoped transactional RPCs.
+- Keep private uploads in nexus-files with membership-gated reads and signed URLs, never public object URLs.
